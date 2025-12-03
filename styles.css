@@ -1,9 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Inter', sans-serif;
+    background: #f7f8fa;
     margin: 0;
     padding: 0;
-    background: #f4f4f4;
-    color: #333;
 }
 
 
@@ -89,6 +90,11 @@ body {
     max-width: 100%;
     margin-top: 10px;
     border-radius: 5px;
+}
+
+.graph-image{
+    text-align: center;
+    margin: 20px 0;
 }
 
 pre {
