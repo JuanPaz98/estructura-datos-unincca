@@ -1,30 +1,3 @@
-// // Archivo script.js
-// // Puedes agregar interactividad al blog aquí.
-// // Por ahora añadimos un pequeño efecto de scroll suave.
-
-// // cargar navbar desde un archivo externo
-// fetch('navbar.html')
-//   .then((res) => res.text())
-//   .then((html) => {
-//     document.getElementById('navbar').innerHTML = html;
-//   });
-
-// document.querySelectorAll('nav a').forEach((link) => {
-//   link.addEventListener('click', (e) => {
-//     e.preventDefault();
-//     const seccion = document.querySelector(e.target.getAttribute('href'));
-//     seccion.scrollIntoView({ behavior: 'smooth' });
-//   });
-// });
-
-// // Toggle del menú responsive
-// const toggle = document.getElementById('navbar-toggle');
-// const links = document.querySelector('.navbar-links');
-
-// toggle.addEventListener('click', () => {
-//   links.classList.toggle('show');
-// });
-
 // Contenido de cada página
 const pages = {
   intro: `
@@ -39,6 +12,26 @@ const pages = {
                 <li><strong>Aristas o ejes (E):</strong> conexiones entre nodos.</li>
             </ul>
 
+            <h3>Tipos de Grafos</h3>
+            <ul>
+                <li><strong>No Dirigido:</strong> conexiones en ambos sentidos.</li>
+                <li><strong>Dirigido:</strong> conexiones con dirección.</li>
+                <li><strong>Ponderado:</strong> aristas con peso.</li>
+            </ul>
+
+            <h3>Ejemplo visual</h3>
+            <img src="https://quickchart.io/graphviz?graph=graph%20G%20%7B%201--2;%201--3;%202--4;%203--5;%204--5;%20%7D"
+                alt="Grafo no dirigido" />
+            <h3>Tipos de Grafos</h3>
+            <ul>
+                <li><strong>No Dirigido:</strong> conexiones en ambos sentidos.</li>
+                <li><strong>Dirigido:</strong> conexiones con dirección.</li>
+                <li><strong>Ponderado:</strong> aristas con peso.</li>
+            </ul>
+
+            <h3>Ejemplo visual</h3>
+            <img src="https://quickchart.io/graphviz?graph=graph%20G%20%7B%201--2;%201--3;%202--4;%203--5;%204--5;%20%7D"
+                alt="Grafo no dirigido" />
             <h3>Tipos de Grafos</h3>
             <ul>
                 <li><strong>No Dirigido:</strong> conexiones en ambos sentidos.</li>
